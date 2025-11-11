@@ -71,8 +71,3 @@ public class BurgerTest {
         assertSame(ingredient3, burger.ingredients.get(1), "ingredient3 должен быть на позиции 1");
     }
 }
-
-
-
-
-
